@@ -1,3 +1,11 @@
 {
-  "type": "module"
+  "type": "module",
+  "scripts": {
+    "build-image": "docker build -t frame-order .",
+    "run-image": "./scripts/run-image.sh",
+    "test": "npm run build-image && node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "pngjs": "^7.0.0"
+  }
 }
